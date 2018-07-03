@@ -18,8 +18,6 @@ Even if some data is available, complete case analysis is a pretty dangerous app
 
 The problem with the MCAR assumption is easy to spot with a simple example. Look at the data to the right, which shows data for 8 people measured on 4 variables. How many clusters can you see? You can probably see 3. The first two rows represent the first cluster. Rows 3 and 4 represent the second cluster. Rows 5 through 8, which represent 50% of the respondents, make up the third cluster. However, if you only use the complete cases – that is, rows 1 through 4 – you can only ever find the first 2 clusters. The third cluster is entirely missing from the data used in complete case analysis.
 
-![](C:/kerne/a.jpg)
-
 Returning to our case study, where we have no complete cases, if we run it using the default options in SPSS’s K-means cluster we get the following error: Not enough cases to perform the cluster analysis. R’s kmeans gives essentially the same message, but worded in a way that seems designed to inflict pain on the user: NA/NaN/Inf in foreign function call (arg1).
 
 **Complete case analysis followed by nearest-neighbor assignment for partial data**
@@ -31,8 +29,6 @@ When this method is used in our case study data, we get an error, as none of the
 **Partial data cluster analysis**
 
 I have reproduced the simple example data set from above. If you can see the three clusters that I described earlier in my post, you have understood the essence of using partial data when clustering. The idea is as simple as this: group people together based on the data that they have in common. When we do this, we can see that the rows 5 through 8 are identical, except for the unknown missing data.
-
-![](C:/Users/김미선/Desktop/2)
 
 We can form clusters if we take this approach to our case study. This is a big improvement on the complete case approach. The partial data k-means algorithm that I have used here is one that I have written and made available in an R package on GitHub called flipCluster. However, the simplest way to use it is from the menus in Displayr (Insert > More > Segments > K-Means Cluster Analysis). 
 
