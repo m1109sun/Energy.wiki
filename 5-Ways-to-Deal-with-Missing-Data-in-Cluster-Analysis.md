@@ -1,4 +1,4 @@
-[https://www.displayr.com/5-ways-deal-missing-data-cluster-analysis/](https://www.displayr.com/5-ways-deal-missing-data-cluster-analysis/)If you have ever tried to perform cluster analysis when you have missing data, there is a good chance your experience was ugly. Most cluster analysis algorithms ignore all of the data for cases with any missing data. Furthermore, best practice for dealing with missing data – multiple imputation – makes no sense when applied to creating clusters in data.
+![](a)[https://www.displayr.com/5-ways-deal-missing-data-cluster-analysis/](https://www.displayr.com/5-ways-deal-missing-data-cluster-analysis/)If you have ever tried to perform cluster analysis when you have missing data, there is a good chance your experience was ugly. Most cluster analysis algorithms ignore all of the data for cases with any missing data. Furthermore, best practice for dealing with missing data – multiple imputation – makes no sense when applied to creating clusters in data.
 In this post I explain and compare the five main options for dealing with missing data when using cluster analysis.
 
 * Complete case analysis
